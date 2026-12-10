@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Saswat545/DSA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Saswat545/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0704-binary-search](https://github.com/Saswat545/DSA/tree/master/0704-binary-search) |
+| [0845-longest-mountain-in-array](https://github.com/Saswat545/DSA/tree/master/0845-longest-mountain-in-array) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Saswat545/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1672-richest-customer-wealth](https://github.com/Saswat545/DSA/tree/master/1672-richest-customer-wealth) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/Saswat545/DSA/tree/master/2016-maximum-difference-between-increasing-elements) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Saswat545/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0678-valid-parenthesis-string](https://github.com/Saswat545/DSA/tree/master/0678-valid-parenthesis-string) |
+| [0845-longest-mountain-in-array](https://github.com/Saswat545/DSA/tree/master/0845-longest-mountain-in-array) |
 ## Stack
 |  |
 | ------- |
@@ -121,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Saswat545/DSA/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Saswat545/DSA/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Saswat545/DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0845-longest-mountain-in-array](https://github.com/Saswat545/DSA/tree/master/0845-longest-mountain-in-array) |
 ## Math
 |  |
 | ------- |
@@ -161,4 +164,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Saswat545/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
+## Enumeration
+|  |
+| ------- |
+| [0845-longest-mountain-in-array](https://github.com/Saswat545/DSA/tree/master/0845-longest-mountain-in-array) |
 <!---LeetCode Topics End-->
