@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/Saswat545/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1672-richest-customer-wealth](https://github.com/Saswat545/DSA/tree/master/1672-richest-customer-wealth) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/Saswat545/DSA/tree/master/2016-maximum-difference-between-increasing-elements) |
+| [2225-find-players-with-zero-or-one-losses](https://github.com/Saswat545/DSA/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Saswat545/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Hash Table
 |  |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Saswat545/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/Saswat545/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0771-jewels-and-stones](https://github.com/Saswat545/DSA/tree/master/0771-jewels-and-stones) |
+| [2225-find-players-with-zero-or-one-losses](https://github.com/Saswat545/DSA/tree/master/2225-find-players-with-zero-or-one-losses) |
 ## Sorting
 |  |
 | ------- |
@@ -56,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Saswat545/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Saswat545/DSA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Saswat545/DSA/tree/master/0347-top-k-frequent-elements) |
+| [2225-find-players-with-zero-or-one-losses](https://github.com/Saswat545/DSA/tree/master/2225-find-players-with-zero-or-one-losses) |
 ## String
 |  |
 | ------- |
@@ -83,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Saswat545/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/Saswat545/DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [2225-find-players-with-zero-or-one-losses](https://github.com/Saswat545/DSA/tree/master/2225-find-players-with-zero-or-one-losses) |
 ## Quickselect
 |  |
 | ------- |
