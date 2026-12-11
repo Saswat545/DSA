@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Saswat545/DSA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Saswat545/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/Saswat545/DSA/tree/master/0560-subarray-sum-equals-k) |
+| [0605-can-place-flowers](https://github.com/Saswat545/DSA/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/Saswat545/DSA/tree/master/0704-binary-search) |
 | [0845-longest-mountain-in-array](https://github.com/Saswat545/DSA/tree/master/0845-longest-mountain-in-array) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Saswat545/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Saswat545/DSA/tree/master/0011-container-with-most-water) |
+| [0605-can-place-flowers](https://github.com/Saswat545/DSA/tree/master/0605-can-place-flowers) |
 | [0678-valid-parenthesis-string](https://github.com/Saswat545/DSA/tree/master/0678-valid-parenthesis-string) |
 ## Bracket Sequences
 |  |
