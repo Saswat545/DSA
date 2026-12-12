@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/Saswat545/DSA/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/Saswat545/DSA/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/Saswat545/DSA/tree/master/0268-missing-number) |
 | [1518-water-bottles](https://github.com/Saswat545/DSA/tree/master/1518-water-bottles) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Saswat545/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Saswat545/DSA/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/Saswat545/DSA/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/Saswat545/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0209-minimum-size-subarray-sum](https://github.com/Saswat545/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/Saswat545/DSA/tree/master/0268-missing-number) |
@@ -188,4 +190,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Saswat545/DSA/tree/master/0209-minimum-size-subarray-sum) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Saswat545/DSA/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
