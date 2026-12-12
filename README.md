@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/Saswat545/DSA/tree/master/1672-richest-customer-wealth) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/Saswat545/DSA/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Saswat545/DSA/tree/master/2225-find-players-with-zero-or-one-losses) |
+| [2428-maximum-sum-of-an-hourglass](https://github.com/Saswat545/DSA/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Saswat545/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Hash Table
 |  |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Saswat545/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Saswat545/DSA/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/Saswat545/DSA/tree/master/0560-subarray-sum-equals-k) |
+| [2428-maximum-sum-of-an-hourglass](https://github.com/Saswat545/DSA/tree/master/2428-maximum-sum-of-an-hourglass) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/Saswat545/DSA/tree/master/0036-valid-sudoku) |
 | [0074-search-a-2d-matrix](https://github.com/Saswat545/DSA/tree/master/0074-search-a-2d-matrix) |
 | [1672-richest-customer-wealth](https://github.com/Saswat545/DSA/tree/master/1672-richest-customer-wealth) |
+| [2428-maximum-sum-of-an-hourglass](https://github.com/Saswat545/DSA/tree/master/2428-maximum-sum-of-an-hourglass) |
 ## Union-Find
 |  |
 | ------- |
