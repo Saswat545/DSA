@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Saswat545/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0605-can-place-flowers](https://github.com/Saswat545/DSA/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/Saswat545/DSA/tree/master/0704-binary-search) |
+| [0724-find-pivot-index](https://github.com/Saswat545/DSA/tree/master/0724-find-pivot-index) |
 | [0845-longest-mountain-in-array](https://github.com/Saswat545/DSA/tree/master/0845-longest-mountain-in-array) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Saswat545/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1672-richest-customer-wealth](https://github.com/Saswat545/DSA/tree/master/1672-richest-customer-wealth) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Saswat545/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Saswat545/DSA/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/Saswat545/DSA/tree/master/0560-subarray-sum-equals-k) |
+| [0724-find-pivot-index](https://github.com/Saswat545/DSA/tree/master/0724-find-pivot-index) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/Saswat545/DSA/tree/master/2428-maximum-sum-of-an-hourglass) |
 ## Dynamic Programming
 |  |
