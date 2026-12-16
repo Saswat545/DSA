@@ -1,10 +1,10 @@
 class Solution:
     def isValid(self, s: str) -> bool:
         stack = []
-        d= {')':'(',']':'[','}':'{'}
+        d= {'(':')','[':']','{':'}'}
         for c in s:
             if c in "{[(":
                 stack.append(c)
-            elif len(stack)==0 or stack.pop() != d[c]:
+            elif len(stack)==0 or d[stack.pop()] != c:
                 return False
         return len(stack)==0
