@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Saswat545/DSA/tree/master/0724-find-pivot-index) |
 | [0845-longest-mountain-in-array](https://github.com/Saswat545/DSA/tree/master/0845-longest-mountain-in-array) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Saswat545/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
+| [1626-best-team-with-no-conflicts](https://github.com/Saswat545/DSA/tree/master/1626-best-team-with-no-conflicts) |
 | [1672-richest-customer-wealth](https://github.com/Saswat545/DSA/tree/master/1672-richest-customer-wealth) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/Saswat545/DSA/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Saswat545/DSA/tree/master/2225-find-players-with-zero-or-one-losses) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/Saswat545/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0435-non-overlapping-intervals](https://github.com/Saswat545/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Saswat545/DSA/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [1626-best-team-with-no-conflicts](https://github.com/Saswat545/DSA/tree/master/1626-best-team-with-no-conflicts) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Saswat545/DSA/tree/master/2225-find-players-with-zero-or-one-losses) |
 ## String
 |  |
@@ -116,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/Saswat545/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/Saswat545/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0845-longest-mountain-in-array](https://github.com/Saswat545/DSA/tree/master/0845-longest-mountain-in-array) |
+| [1626-best-team-with-no-conflicts](https://github.com/Saswat545/DSA/tree/master/1626-best-team-with-no-conflicts) |
 ## Stack
 |  |
 | ------- |
@@ -259,4 +262,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/Saswat545/DSA/tree/master/0700-search-in-a-binary-search-tree) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [1626-best-team-with-no-conflicts](https://github.com/Saswat545/DSA/tree/master/1626-best-team-with-no-conflicts) |
 <!---LeetCode Topics End-->
